@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Listing</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      background-color: white;
+    }
+    h2 {
+      color: #333;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    .product {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .product:last-child {
+      border-bottom: none;
+    }
+    .name {
+      font-weight: bold;
+    }
+    .price {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Our Products</h1>
+</header>
+
+<div class="container">
+  <h2>Available Items</h2>
+
+  <div class="product">
+    <div class="name">Alawar Madara</div>
+    <div class="price">₦500 per pack</div>
+  </div>
+
+  <div class="product">
+    <div class="name">Gullisuwa</div>
+    <div class="price">₦100 per pack</div>
+  </div>
+
+  <div class="product">
+    <div class="name">Atampa</div>
+    <div class="price">₦2000 per palle</div>
+  </div>
+
+  <div class="product">
+    <div class="name">Shadda</div>
+    <div class="price">₦4000 per pack</div>
+  </div>
+</div>
+
+</body>
+</html>
